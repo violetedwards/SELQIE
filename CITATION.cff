@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Edwards"
+  given-names: "Violet"
+title: "SELQIE"
+version: 0.1.2
+date-released: 2026-12-10
+url: "https://github.com/violetedwards/SELQIE"
