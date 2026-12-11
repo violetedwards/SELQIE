@@ -1,8 +1,6 @@
 # SELQIE
 SELected Quantum Interacting Electrons
 
-# WORK IN PROGRESS - CURRENTLY NOT WORKING
-
 A modular python package for ab initio selected quantum chemistry methods.
 ReadTheDocs: https://selqie.readthedocs.io/
 
@@ -21,13 +19,12 @@ BLAS
 
 Current code features:
 - it works
-- HCI
-- ACI
-- CIPSI
+- Energy & CI vector and determinant output
+- Range of selected methods (HCI, ACI, ASCI, CIPSI, HACI)
 
 Next planned functionality (in order):
-- Other Selected CI methods implemented. (ACI, ASCI, etc)
 - Ability to run FORTRAN code in parallel.
+- Higher eigenvalues
 
 Future ideas (not in order):
 - Orbital optimisation
